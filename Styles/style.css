@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* full viewport height */
+}
+
+.card{
+    background-color: white;
+    border-radius: 20px;
+    padding: 1rem;
+    max-width: 320px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image img{
+    border-radius: 20px;
+    max-width: 100%;
+    display: block; /*By default, an <img> element is inline-block, which means it behaves partly like 
+text When we change it to display: block, it:Removes that inline “text-like” behavior.Makes the image act 
+like a block-level element (like a <div>).Allows us to use margin auto properly to center it horizontally.*/
+    margin: 0 auto 1rem auto;
+
+}
+
+.card h1{
+    font-size: 20px;
+    font-weight: 700;
+    color: hsl(218, 44%, 22%);
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.describe{
+    font-size: 15px;
+    line-height: 1.4;
+    margin-bottom: 1.5rem;
+    color: hsl(220, 15%, 55%);
+}
